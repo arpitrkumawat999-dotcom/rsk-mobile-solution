@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>RSK Mobile Solution | Ahmedabad</title>
+
+    <!-- CSS START -->
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f4f4f4;
+        }
+
+        header {
+            background: #0a3d62;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        nav {
+            background: #1e3799;
+            text-align: center;
+            padding: 12px;
+        }
+
+        nav a {
+            color: white;
+            margin: 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .hero {
+            background: white;
+            text-align: center;
+            padding: 40px;
+        }
+
+        .services {
+            padding: 20px;
+            text-align: center;
+        }
+
+        .service {
+            background: white;
+            width: 260px;
+            display: inline-block;
+            margin: 15px;
+            padding: 15px;
+            border-radius: 12px;
+        }
+
+        .about, .contact, .reviews {
+            background: white;
+            margin: 20px;
+            padding: 25px;
+            border-radius: 12px;
+            text-align: center;
+        }
+
+        button {
+            background: #25D366;
+            color: white;
+            border: none;
+            padding: 12px 20px;
+            font-size: 16px;
+            cursor: pointer;
+            margin: 10px;
+        }
+
+        footer {
+            background: #0a3d62;
+            color: white;
+            text-align: center;
+            padding: 12px;
+        }
+
+        /* CUSTOMER REVIEWS */
+        .review-box {
+            background: #f8f8f8;
+            width: 260px;
+            display: inline-block;
+            margin: 15px;
+            padding: 15px;
+            border-radius: 12px;
+        }
+
+        .review-box span {
+            color: #f1c40f;
+            font-size: 18px;
+        }
+
+        .google-review-btn {
+            background: #4285F4;
+            color: white;
+            border: none;
+            padding: 12px 20px;
+            font-size: 16px;
+            cursor: pointer;
+            margin-top: 15px;
+        }
+
+        /* Suggestion Form */
+        .suggestion-form {
+            margin-top: 30px;
+            text-align: left;
+            max-width: 400px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .suggestion-form label {
+            display: block;
+            margin-top: 10px;
+            font-weight: bold;
+        }
+
+        .suggestion-form input, .suggestion-form textarea, .suggestion-form select {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            border-radius: 6px;
+            border: 1px solid #ccc;
+        }
+
+        .suggestion-form button {
+            width: 100%;
+            margin-top: 15px;
+        }
+    </style>
+    <!-- CSS END -->
+</head>
+
+<body>
+
+<header>
+    <h1>RSK Mobile Solution</h1>
+    <p>Mobile Repair Services – Ahmedabad</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#services">Services</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="home" class="hero">
+    <h2>Fast & Trusted Mobile Repair</h2>
+    <p>Android & iPhone Repair Experts</p>
+    <button onclick="callNow()">Call Now</button>
+</section>
+
+<section id="services" class="services">
+    <h2>Our Services</h2>
+
+    <div class="service">
+        <h3>Screen Repair</h3>
+        <p>Broken screen & touch problem</p>
+    </div>
+
+    <div class="service">
+        <h3>Battery Replacement</h3>
+        <p>Original battery with warranty</p>
+    </div>
+
+    <div class="service">
+        <h3>Other Repairs</h3>
+        <p>Charging | Software | Water Damage</p>
+    </div>
+</section>
+
+<section id="about" class="about">
+    <h2>About Us</h2>
+    <p>
+        RSK Mobile Solution is a trusted mobile repair shop in Ahmedabad.
+        We provide quality service at affordable prices.
+    </p>
+</section>
+
+<!-- CUSTOMER REVIEWS -->
+<section class="reviews">
+    <h2>Customer Reviews</h2>
+
+    <div class="review-box">
+        <span>★★★★★</span>
+        <p>Very fast service. My screen was repaired in 30 minutes.</p>
+        <strong>- Rahul, Ahmedabad</strong>
+    </div>
+
+    <div class="review-box">
+        <span>★★★★★</span>
+        <p>Best mobile repair shop. Honest pricing.</p>
+        <strong>- Priya Patel</strong>
+    </div>
+
+    <div class="review-box">
+        <span>★★★★☆</span>
+        <p>Good service and polite behaviour.</p>
+        <strong>- Aman Shah</strong>
+    </div>
+
+    <button class="google-review-btn" onclick="googleReview()">
+        ⭐ Give Us a Google Review
+    </button>
+
+    <!-- Suggestion Form -->
+    <div class="suggestion-form">
+        <h3>Leave Your Suggestion / Review</h3>
+        <label for="name">Name:</label>
+        <input type="text" id="name" placeholder="Your Name">
+
+        <label for="rating">Rating:</label>
+        <select id="rating">
+            <option value="★★★★★">★★★★★</option>
+            <option value="★★★★☆">★★★★☆</option>
+            <option value="★★★☆☆">★★★☆☆</option>
+            <option value="★★☆☆☆">★★☆☆☆</option>
+            <option value="★☆☆☆☆">★☆☆☆☆</option>
+        </select>
+
+        <label for="message">Message:</label>
+        <textarea id="message" rows="3" placeholder="Your review or suggestion"></textarea>
+
+        <button onclick="submitSuggestion()">Submit</button>
+    </div>
+</section>
+
+<section id="contact" class="contact">
+    <h2>Contact Us</h2>
+    <p><strong>Phone:</strong> 7878553535</p>
+    <p><strong>Address:</strong> RSK Mobile Solution, Bharvad Vas Odhav Gam, Gujarat 382415</p>
+
+    <iframe
+        src="https://www.google.com/maps?q=RSK%20Mobile%20Solution%2C%20Bharvad%20Vas%2C%20Odhav%20Gam%2C%20Gujarat%20382415&output=embed"
+        width="100%" height="250" style="border:0;">
+    </iframe>
+
+    <br>
+    <button onclick="whatsapp()">WhatsApp Chat</button>
+</section>
+
+<footer>
+    <p>© 2026 RSK Mobile Solution</p>
+</footer>
+
+<!-- JAVASCRIPT START -->
+<script>
+    function whatsapp() {
+        window.open("https://wa.me/917878553535", "_blank");
+    }
+
+    function callNow() {
+        window.location.href = "tel:+917878553535";
+    }
+
+    function googleReview() {
+        window.open("https://g.page/r/XXXXXXXX/review", "_blank");
+    }
+
+    function submitSuggestion() {
+        const name = document.getElementById('name').value;
+        const rating = document.getElementById('rating').value;
+        const message = document.getElementById('message').value;
+
+        if(name && message) {
+            alert(`Thank you ${name} for your review!\nRating: ${rating}\nMessage: ${message}`);
+            document.getElementById('name').value = '';
+            document.getElementById('rating').value = '★★★★★';
+            document.getElementById('message').value = '';
+        } else {
+            alert('Please enter your name and message.');
+        }
+    }
+</script>
+<!-- JAVASCRIPT END -->
+
+</body>
+</html>
